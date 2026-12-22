@@ -1,0 +1,1 @@
+{"name":"Local: A_Sticky_Key","url":"c:\\competitive-programming\\Week-37\\Day-3\\A_Sticky_Key.cpp","tests":[{"id":1797916361927,"input":"3\n3\nabbc\n3\naaaa\n4\naabbb\n","output":"1\n1\n2\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\competitive-programming\\Week-37\\Day-3\\A_Sticky_Key.cpp","group":"local","local":true}
